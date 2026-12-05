@@ -1,0 +1,43 @@
+.stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
+ background:linear-gradient(140deg,rgba(5,32,52,.85),rgba(8,54,72,.72) 55%,rgba(7,32,53,.81)), #113b50 url("__LATAR__") center / cover fixed;
+}
+[data-testid="stHeader"]{background:transparent}
+[data-testid="stMainBlockContainer"]{max-width:76rem;padding:clamp(3.7rem,6vh,5rem) clamp(.9rem,4vw,3.2rem) 5rem}
+.laut-judul{
+ position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(17rem,26vw,23rem);
+ overflow:hidden;border:2px solid #528c92;border-radius:2.2rem .9rem 2.2rem .9rem;
+ background:linear-gradient(90deg,#08323fe6,#194e68b3), #113d50 url("__LATAR__") center right / cover no-repeat;
+ box-shadow:0 7px 0 #082835,0 16px 50px #04243666;
+}
+.laut-judul::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#092e3de8 0%,#092d3fa8 33%,transparent 67%)}
+.laut-copy{width:56%;padding:clamp(1.2rem,3.3vw,3.2rem)}
+.laut-judul h1{font-family:ui-rounded,"Trebuchet MS",sans-serif;color:#fff3cb;font-weight:900;line-height:.99;letter-spacing:-.045em;font-size:clamp(2.25rem,4.2vw,4.45rem);padding:0;margin:0}
+.laut-judul h1 span{display:block;color:#ffcf55;text-shadow:0 3px #7d501f}
+.laut-judul p{color:#dcf3e8;margin:.85rem 0 0;line-height:1.5;max-width:30ch}
+[data-testid="stForm"],.st-key-hasil{border-radius:1.2rem;background:#fff7e6;color:#153b42;
+ border:2px solid #d8c79d;box-shadow:0 5px 0 #092f3b,0 10px 27px #072d4159;padding:clamp(1.1rem,2.5vw,2rem)}
+[data-testid="stForm"]{background:
+ radial-gradient(circle at 11px 11px,#a38654 2px,transparent 3px),
+ radial-gradient(circle at calc(100% - 11px) 11px,#a38654 2px,transparent 3px),
+ linear-gradient(110deg,#fff6dd,#fff9eb 63%,#f4ecd8);border-bottom:5px solid #cca86d}
+[data-testid="stForm"] label p,.st-key-hasil label p{color:#204550;font-weight:650}
+[data-testid="stFormSubmitButton"] button{background:#f9c64c;border:2px solid #674c19;border-radius:.85rem;color:#312819;font-weight:750;box-shadow:0 3px 0 #9a711e;padding:.4rem 1.25rem}
+[data-testid="stFormSubmitButton"] button:hover{background:#ffdc78;color:#302515;border-color:#715119}
+.st-key-hasil h2,.st-key-hasil h3{font-family:ui-rounded,"Trebuchet MS",sans-serif;color:#174653;font-weight:800}
+[data-testid="stMetric"]{background:#e2efdf;border:1px solid #baceb7;border-radius:.9rem;padding:.85rem 1rem}
+[data-testid="stMetricValue"]{color:#15505b;font-weight:750}
+.st-key-hasil [data-testid="stCaptionContainer"],[data-testid="stForm"] [data-testid="stCaptionContainer"]{color:#475f60}
+.st-key-modelinfo,[data-testid="stProgress"]{background:#0b3548;color:#d3efea;border-radius:.9rem;padding:.6rem 1rem;overflow-wrap:anywhere}
+.st-key-modelinfo [data-testid="stCaptionContainer"],[data-testid="stProgress"] p{color:#d3efea}
+@media(max-width:650px){[data-testid="stMainBlockContainer"]{padding:3.6rem .8rem 3rem}.laut-judul{min-height:15rem;background-position:72% center}.laut-judul::before{background:linear-gradient(90deg,#082c3de8, #082c3da6 45%,transparent 80%)}.laut-copy{width:63%;padding:.95rem}.laut-judul h1{font-size:clamp(1.8rem,7.4vw,2.7rem)}.laut-judul p{font-size:.94rem}}
+.laut-copy{z-index:2}
+.reef-scene{position:absolute;inset:0 0 0 55%;pointer-events:none;overflow:hidden}
+.reef-floor{position:absolute;bottom:-37%;left:-10%;width:130%;height:55%;background:linear-gradient(#72aab2,#397785 40%);border-radius:50%;transform:rotate(-5deg);box-shadow:0 -3px #9cc9bc}
+.nanas{position:absolute;bottom:8%;right:20%;width:clamp(8rem,13vw,12rem);aspect-ratio:.64;transform:rotate(4deg);filter:drop-shadow(5px 9px 0 #103a4590)}
+.mahkota{position:absolute;inset:-3% 7% 52%;background:repeating-linear-gradient(72deg,#268b77 0 12%,#389e7c 15% 25%,#7dc38b 28% 31%);clip-path:polygon(45% 100%,1% 29%,31% 49%,23% 9%,48% 42%,52% 0,64% 42%,93% 10%,78% 61%,100% 39%,72% 99%)}
+.buah{position:absolute;inset:33% 0 0;border-radius:47% 47% 24% 24%;border:3px solid #503e39;overflow:hidden;background:repeating-linear-gradient(53deg,transparent 0 23px,#87501e92 24px 26px,transparent 27px 30px),repeating-linear-gradient(-52deg,transparent 0 23px,#a656249e 24px 26px,transparent 27px 30px),radial-gradient(ellipse at 32% 24%,#ffe17e,#f4ac49 50%,#c47734 88%);box-shadow:inset -10px -5px #a6632c64,inset 4px 3px #ffdf86}
+.jendela,.pintu{position:absolute;background:#518c98;border:3px solid #244d61;box-shadow:inset 0 0 0 3px #99c3bf,1px 2px #684526}
+.jendela{width:24%;aspect-ratio:1;top:21%;left:17%;border-radius:50%;background:radial-gradient(circle,#fff1a4 28%,#e8ad59 45%,#355567 47%,#76a4a8 58%)}
+.pintu{height:46%;width:37%;bottom:-1%;right:17%;border-radius:50% 50% 3% 3%;background:radial-gradient(circle at 24% 65%,#f6db88 0 3%,transparent 5%),linear-gradient(120deg,#91bac5,#4c7d89)}
+.reef-bubbles{position:absolute;top:22%;left:16%;width:26px;height:26px;border-radius:50%;border:1px solid #a5dcdcb0;background:radial-gradient(circle at 25% 20%,#e9ffffc2 0 7%,transparent 12%);box-shadow:32px -29px 0 -7px #aad4d887,-30px 49px 0 -9px #b9dcccaa,6px 84px 0 -5px #aad4d84d}
+@media(max-width:650px){.reef-scene{left:59%}.nanas{width:clamp(5rem,21vw,8rem);right:12%;bottom:15%}.reef-bubbles{top:15%;left:23%}}
