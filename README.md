@@ -305,7 +305,9 @@ Untuk merujuk model awal, gunakan informasi sitasi pada [kartu model CardiffNLP]
 
 ## Acknowledgments
 
-Kami berterima kasih kepada **Big Data Lab, Information Systems Study Program, Universitas Multimedia Nusantara (UMN)** atas dukungan akademik, kepada CardiffNLP atas ketersediaan model awal, serta kepada Maudy Ayunda dan para penonton yang komentarnya menjadi sumber penelitian.
+Kami mengucapkan terima kasih kepada dosen pengampu mata kuliah IS794 Deep Learning atas bimbingan, arahan, dan masukan selama pelaksanaan proyek ini. Kami juga menyampaikan terima kasih kepada para asisten laboratorium Muhammad Faiq Hakim Ulinnuha atas pendampingan dan bantuan teknis selama proses pembelajaran dan pengembangan proyek.
+
+Apresiasi juga kami sampaikan kepada seluruh anggota Kelompok Spongebob atas kerja sama dan kontribusi dalam setiap tahapan penelitian, mulai dari pengumpulan data, pengembangan model, evaluasi, hingga implementasi aplikasi.
 
 ## Contact
 
@@ -313,7 +315,3 @@ Kami berterima kasih kepada **Big Data Lab, Information Systems Study Program, U
 Kayleen Arli Lukito, Nur Aini Dwi Novianti, Laura Putri Andika, Deswanto Lase, dan Kevin Sadrakh Sitinjak.
 
 Untuk pertanyaan atau laporan kendala, gunakan [GitHub Issues](https://github.com/sa4turn/analisis-komentar-youtube/issues). Sertakan langkah untuk mereproduksi kendala dan pesan galat yang sudah dibersihkan dari kunci API serta token.
-
-## License
-
-Kelompok belum menetapkan lisensi untuk kode proyek ini. Model awal, dependensi, dan konten YouTube mengikuti ketentuan masing-masing penyedia.
