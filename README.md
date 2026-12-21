@@ -325,6 +325,20 @@ Apresiasi juga kami sampaikan kepada seluruh anggota Kelompok Spongebob atas ker
 ## Contact
 
 **Kelompok Spongebob · IS794 A**  
-Kayleen Arli Lukito, Nur Aini Dwi Novianti, Laura Putri Andika, Deswanto Lase, dan Kevin Sadrakh Sitinjak.
+## 📧 Contact
 
-Untuk pertanyaan atau laporan kendala, gunakan [GitHub Issues](https://github.com/sa4turn/analisis-komentar-youtube/issues). Sertakan langkah untuk mereproduksi kendala dan pesan galat yang sudah dibersihkan dari kunci API serta token.
+**Kelompok Spongebob – IS794 Deep Learning (Class A)**  
+Information Systems Study Program  
+Universitas Multimedia Nusantara
+
+### Team Members
+- Kayleen Arli Lukito
+- Nur Aini Dwi Novianti
+- Laura Putri Andika
+- Deswanto Lase
+- Kevin Sadrakh Sitinjak
+
+For questions, feedback, or collaboration, please contact us through:
+
+- **Email:** nur.aini@student.umn.ac.id
+- **GitHub Issues:** [Submit an Issue](https://github.com/sa4turn/analisis-komentar-youtube/issues)
