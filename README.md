@@ -98,7 +98,7 @@ Isi atau perbarui kedua nilai berikut, lalu simpan. Ganti nilai contoh kunci API
 
 ```toml
 MODEL_SOURCE = "nurainidwi/xlm-roberta-maudy-best"
-YOUTUBE_API_KEY = "GANTI_DENGAN_KUNCI_API"
+YOUTUBE_API_KEY = "GANTI_DENGAN_API_KEY_KAMU_YAHHH"
 ```
 
 Jangan unggah `.streamlit/secrets.toml` ke GitHub. Pastikan `.gitignore` memuat `.streamlit/secrets.toml` dan `.venv/` sebelum melakukan *commit*.
@@ -297,11 +297,24 @@ Simpan hasil ekspor di repositori model terpisah. Atur `MODEL_BACKEND = "onnx"`,
 
 ## Citation
 
-Rujukan untuk laporan mata kuliah ini dapat ditulis sebagai berikut.
+## 📝 Citation
 
-> Kelompok Spongebob. (2026). *Analisis sentimen multibahasa komentar YouTube menggunakan XLM-RoBERTa: Studi kasus video Maudy Ayunda “Mindfulness in the Age of Bad News”*. Laporan proyek akhir IS794 Deep Learning, Universitas Multimedia Nusantara. [Repositori proyek](https://github.com/sa4turn/analisis-komentar-youtube).
+If you find this project useful for your research or academic work, please cite it using the following BibTeX entry:
 
-Untuk merujuk model awal, gunakan informasi sitasi pada [kartu model CardiffNLP](https://huggingface.co/cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual).
+```bibtex
+@techreport{spongebob2026xlmroberta,
+  title       = {Analisis Sentimen Multibahasa Komentar YouTube Menggunakan {XLM-RoBERTa}: Studi Kasus Video Maudy Ayunda "Mindfulness in the Age of Bad News"},
+  author      = {Lukito, Kayleen Arli and
+                 Novianti, Nur Aini Dwi and
+                 Andika, Laura Putri and
+                 Lase, Deswanto and
+                 Sitinjak, Kevin Sadrakh},
+  institution = {Universitas Multimedia Nusantara},
+  type        = {IS794 Deep Learning Final Project Report},
+  year        = {2026},
+  url         = {https://github.com/sa4turn/analisis-komentar-youtube}
+}
+```
 
 ## Acknowledgments
 
